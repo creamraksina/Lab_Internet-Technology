@@ -1,5 +1,6 @@
 <!DOCTYPE html>
 <html>
+<meta charset="UTF-8"> //เอาไว้เพื่อให้สามารถแสดงผลภาษาไทยได้
 <body>
 <?php
 $student_name = 'Raksina Prempredakul';
