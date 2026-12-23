@@ -8,7 +8,7 @@ $student_id = '6830202388';
 $student_major = 'Digital Science and Technology';
 $student_Gender = 'Female';
 $year_of_birth = 2006;
-$age = 2026 - $year_of_birth;
+$age = date('Y') - $year_of_birth; //ตัวแปร dahe('Y') จะคืนค่าปีปัจจุบันเป็นตัวเลข 4 หลัก เช่น 2024 และเราจะนำมาลบกับปีเกิดเพื่อหาค่าอายุ
 
 echo "Student Name: $student_name <br>
 Student ID: $student_id <br>
